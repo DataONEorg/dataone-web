@@ -183,5 +183,8 @@ $ ssh-copy-id -i deploy_rsa.pub user@deployhost
 
 Set up Secrets variables pointing at the deploy location, in the GitHub repository settings for $HOST, $PORT, $USER, $GROUP, and $KEY. See https://github.com/DataONEorg/rsync-deploy for more details on these secret variables, and how to configure the GHA workflow to deploy files to various target directories. In this case, the workflow is configured to deploy the `preview` branch to a directory served by https://preview.dataone.org, and the `main` branch to https://dataone.org.
 
+The workflow connects to the NCEAS network through Tailscale before deploying. The `deploy` environment variables `TS_OAUTH_CLIENT_ID`, `TS_AUDIENCE`, and `TS_TAG` hold the Tailscale identity's client ID, audience, and assigned CI tag, including the `tag:` prefix.
+The Tailscale federated identity must trust the GitHub OIDC subject `repo:DataONEorg/dataone-web:environment:deploy`.
+
 # Credits
 - Photo of the Santa Barbara, California, metropolitan area (santa_barbara__NASA.jpg): NASA
