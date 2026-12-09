@@ -203,7 +203,7 @@ Please see these additional resources for help with markdown:
 
 * [Markdown reference](https://commonmark.org/help/ "Markdown reference")
 * [Ten minute tutorial](https://commonmark.org/help/tutorial/ "Ten minute tutorial")
-* For a longer example where you can also preview the results, checkout the [Showdown Live Editor](http://demo.showdownjs.com/ "Showdown Live Editor").
+* For a longer example where you can also preview the results, checkout the [Showdown Live Editor](http://tool.bajins.com/sd "Showdown Live Editor").
 
 ## Saving and Editing Portals
 
