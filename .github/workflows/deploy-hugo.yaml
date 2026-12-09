@@ -38,7 +38,7 @@ jobs:
         run: |
             echo "Building site: ${{ env.SITE }}"
             npm install
-            if [ "$env.SITE" = "www.dataone.org" ]; then hugo; else hugo --baseURL=https://${{ env.SITE }}; fi
+            if [ "$SITE" = "www.dataone.org" ]; then hugo; else hugo --baseURL="https://$SITE"; fi
       - name: Connect to Tailscale
         uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
         with:
